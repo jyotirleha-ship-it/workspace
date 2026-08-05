@@ -13,7 +13,7 @@ const shopModel = (() => {
     const product = products.find((item) => item.id === productId);
     if (!product) return;
 
-    const existing = cart.get(productId) || { ...product, quantity: 0 };
+    const existing = cart.get(productId) || { ...product, quantity: 1 };
     existing.quantity += 1;
     cart.set(productId, existing);
   };
